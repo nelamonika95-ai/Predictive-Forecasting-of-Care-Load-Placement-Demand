@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-08-01T14:18:31",
+  "runtime_seconds": 708.5,
+  "meta": {
+    "all_breaks": [
+      "2024-03-30 00:00:00",
+      "2025-01-12 00:00:00",
+      "2025-03-13 00:00:00"
+    ],
+    "n_reported_days": 720,
+    "n_calendar_days": 1075,
+    "coverage_pct": 67.0,
+    "first_date": "2023-01-12 00:00:00",
+    "last_date": "2025-12-21 00:00:00",
+    "break_date": "2025-03-13 00:00:00",
+    "regime_start": "2025-03-27 00:00:00",
+    "regime_days": 270,
+    "regime_reported_days": 179,
+    "pre_break_mean_hhs": 7421.454545454545,
+    "post_regime_mean_hhs": 2266.5407407407406
+  },
+  "diagnostics": {
+    "hhs_stock": {
+      "adf_full": {
+        "adf_stat": -1.223,
+        "p_value": 0.6635,
+        "stationary_at_5pct": false
+      },
+      "adf_regime": {
+        "adf_stat": -2.329,
+        "p_value": 0.1628,
+        "stationary_at_5pct": false
+      },
+      "adf_regime_diff": {
+        "adf_stat": -1.997,
+        "p_value": 0.2877,
+        "stationary_at_5pct": false
+      },
+      "seasonal_strength": 0.16149832657678442,
+      "trend_strength": 0.9987434063531127
+    },
+    "discharges": {
+      "adf_full": {
+        "adf_stat": -0.549,
+        "p_value": 0.882,
+        "stationary_at_5pct": false
+      },
+      "adf_regime": {
+        "adf_stat": -2.727,
+        "p_value": 0.0694,
+        "stationary_at_5pct": false
+      },
+      "adf_regime_diff": {
+        "adf_stat": -6.058,
+        "p_value": 0.0,
+        "stationary_at_5pct": true
+      },
+      "seasonal_strength": 0.42339207995500405,
+      "trend_strength": 0.6124885085836409
+    }
+  },
+  "champions": {
+    "hhs_stock": "ARIMA",
+    "discharges": "Exponential smoothing (ETS)"
+  },
+  "targets": {
+    "hhs_stock": "Children in HHS Care (care load)",
+    "discharges": "Children discharged from HHS Care (placement demand)"
+  },
+  "max_horizon": 14,
+  "n_models": 9,
+  "n_origins": 40
+}

@@ -1,0 +1,19 @@
+target,Model,Forecast Accuracy % (h=7),Surge Lead Time (median days),Surge Detection Rate %,Forecast Stability Index,Horizon Degradation (MAE14/MAE1)
+hhs_stock,ARIMA,98.8,7.5,66.7,98.5,7.66
+hhs_stock,Drift (linear trend),98.9,2.0,50.0,98.9,9.4
+hhs_stock,Exponential smoothing (ETS),98.9,7.5,66.7,98.5,7.78
+hhs_stock,Gradient Boosting,98.7,6.5,66.7,98.5,9.85
+hhs_stock,Moving average (7d),97.4,0.0,0.0,98.9,3.46
+hhs_stock,Naive (persistence),98.2,0.0,0.0,98.8,9.06
+hhs_stock,Random Forest,98.8,2.0,50.0,98.7,8.91
+hhs_stock,SARIMA (weekly),98.8,7.5,66.7,98.4,8.75
+hhs_stock,Seasonal naive (t-7),98.2,0.0,0.0,99.1,1.68
+discharges,ARIMA,57.4,0.0,0.0,85.2,0.8
+discharges,Drift (linear trend),51.5,0.0,0.0,35.8,0.94
+discharges,Exponential smoothing (ETS),64.7,0.0,16.7,76.4,0.89
+discharges,Gradient Boosting,55.8,0.0,33.3,69.8,1.01
+discharges,Moving average (7d),53.0,0.0,0.0,85.0,0.77
+discharges,Naive (persistence),57.5,0.0,0.0,52.6,0.78
+discharges,Random Forest,64.9,0.0,16.7,69.3,0.9
+discharges,SARIMA (weekly),62.2,0.0,0.0,84.9,1.07
+discharges,Seasonal naive (t-7),57.5,0.0,0.0,81.8,0.83
